@@ -1,0 +1,10 @@
+FROM node:20-alpine AS node
+WORKDIR /app
+COPY src/Portfolio.Client/package*.json ./
+RUN npm install
+COPY src/Portfolio.Client/ .
+RUN npm run build --configuration production
+
+FROM nginx:alpine
+COPY --from=node /app/dist /usr/share/nginx/html
+EXPOSE 80
