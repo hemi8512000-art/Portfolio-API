@@ -1,0 +1,33 @@
+@base = https://localhost:7001
+
+### Get all projects
+GET {{base}}/api/projects
+Accept: application/json
+
+### Get projects filtered by tag (e.g. "dotnet")
+GET {{base}}/api/projects?tag=dotnet
+
+### Create a new project
+POST {{base}}/api/projects
+Content-Type: application/json
+
+{
+  "name": "Sample Project",
+  "description": "Created from the .http file",
+  "tech": [".NET 8", "Angular"],
+  "demoUrl": "https://example.com",
+  "repoUrl": "https://github.com/hemi8512000-art/Portfolio-API"
+}
+
+### Update project #1
+PUT {{base}}/api/projects/1
+Content-Type: application/json
+
+{
+  "name": "Portfolio-API (updated)",
+  "description": "Updated via .http file",
+  "tech": [".NET 8", "Minimal API"]
+}
+
+### Delete project #2
+DELETE {{base}}/api/projects/2
