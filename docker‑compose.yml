@@ -1,0 +1,1 @@
+yaml<br>version: "3.8"<br><br>services:<br> api:<br> build:<br> context: .<br> dockerfile: Dockerfile.Api<br> ports:<br> - "8080:8080"<br> environment:<br> - ASPNETCORE_ENVIRONMENT=Development<br><br> client:<br> build:<br> context: .<br> dockerfile: Dockerfile.Client<br> ports:<br> - "4200:80"<br> depends_on:<br> - api<br>
