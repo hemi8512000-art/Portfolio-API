@@ -7,8 +7,8 @@ Store, search, and list your projects (name, description, tech stack, live demo 
 
 ```bash
 # 1️⃣ Clone the repo
-git clone https://github.com/hemi8512000-art/PortfolioAPI.git
-cd PortfolioAPI
+git clone https://github.com/hemi8512000-art/Portfolio-API.git
+cd Portfolio-API
 
 # 2️⃣ Run the backend
 cd src/Portfolio.Api
