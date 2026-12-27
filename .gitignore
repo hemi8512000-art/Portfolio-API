@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+*.pdb
+*.user
+*.untracked
+*.filelist
+# NuGet / packages
+**/bin/
+**/obj/
+# Angular build artifacts
+dist/
+# Environment specific
+**.env
+# VS Code
+.vscode/
+# Rider
+*.sln.iml
+# ReSharper
+*.resharper.*
+# TeamCity
+*.teamcity.*
